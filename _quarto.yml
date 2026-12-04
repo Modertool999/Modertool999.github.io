@@ -22,6 +22,15 @@ website:
         text: Research
       - href: ford/index.qmd
         text: Ford Circles
+    tools:
+      - icon: github
+        href: https://github.com/Modertool999
+        text: GitHub
+        aria-label: GitHub
+      - icon: envelope
+        href: mailto:mbg237@cornell.edu
+        text: Email
+        aria-label: Email
 
 
 format:

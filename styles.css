@@ -7,6 +7,18 @@
   background-color: var(--site-blue);
 }
 
+.navbar .quarto-navigation-tool {
+  color: #fff;
+  /* Match Quarto's default 26px search icon. */
+  font-size: 26px;
+}
+
+.navbar .quarto-navigation-tool:hover,
+.navbar .quarto-navigation-tool:focus-visible {
+  color: #fff;
+  opacity: 0.8;
+}
+
 /* Ford background: behind homepage content, without blocking clicks. */
 body:has(.ford-controls) {
   isolation: isolate;
