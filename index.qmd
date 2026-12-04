@@ -1,22 +1,22 @@
 <div class="home-cover">
 
-I'm an undergrad senior studying computer science at Cornell, interested in programming language theory and formal verification. Some areas I find especially exciting:
+I'm a senior at Cornell interested in programming language theory and formal verification, especially for {probabilistic, nondeterministic, concurrent} programs. I also enjoy category theory, [HoTT](https://en.wikipedia.org/wiki/Homotopy_type_theory), logic, (co)algebra, and complexity theory.
 
-- Category theory and HoTT: I like to browse [nLab](https://ncatlab.org) and the [HoTT book](https://homotopytypetheory.org/book/) (when I can).
+Some ideas I've been thinking about recently:
 
-- Coalgebra: automata as coalgebras and using coinduction to reason about infinite behavior.
+- Univalent foundations (the relatively recent idea that HoTT can serve as a logical basis for all of mathematics, as opposed to the traditional basis of [ZFC set theory](https://en.wikipedia.org/wiki/Zermelo%E2%80%93Fraenkel_set_theory)).
 
-- Probabilistic programming: [*Foundations of Probabilistic Programming*](https://doi.org/10.1017/9781108770750) is next on my reading list.
+- Verifying proof assistants: Rocq and Lean have sound type systems, but how do we know their kernels (i.e., the implementations of those type systems) are sound?
+
+  - An example I find especially interesting is the [“disproof” of the Collatz conjecture](https://leodemoura.github.io/blog/2026-8-1-postmortem-for-kernel-soundness-bug-14576/).
 
 Outside of CS, I enjoy playing bass guitar, skateboarding, reading, and watching New York sports.
+
+Feel free to email me at [mbg237@cornell.edu](mailto:mbg237@cornell.edu)!
+
 </div>
 
-<div class="home-cover">
 
-> I care a lot about biodiversity and environmental justice; in high school I volunteered as a gardener at [Wave Hill](https://www.wavehill.org), a lovely botanical garden in the Bronx. I think a lot about the environmental impact of AI compute and data centers. Whatever we build should be worth what it costs the world.
-
-Feel free to email me at mbg237@cornell.edu!
-</div>
 
 
 
@@ -37,6 +37,13 @@ Feel free to email me at mbg237@cornell.edu!
   <img src="media/young_modi.jpg" class="young-modi-photo" alt="Photo of me when I was younger" width="4032" height="3024">
   <figcaption>may 14th, 2010</figcaption>
 </figure>
+```
+
+```{=html}
+<img src="https://64.media.tumblr.com/592d1c84f5ddedda482989fdd352a9c9/tumblr_ncx3k4PHUh1tk2r8jo1_500.gif"
+     alt="cool skateboard gif"
+     loading="lazy" referrerpolicy="no-referrer"
+     style="display: block; width: 200px; max-width: 100%; height: auto; margin: 0 0 24px;">
 ```
 
 
