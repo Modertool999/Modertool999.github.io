@@ -219,6 +219,26 @@ body:has(.ford-controls) .home-photo-controls .home-background-controls {
   margin: 0;
 }
 
+/* One equal-width column per GIF keeps the entire collection on one line. */
+.home-gifs {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(2px, 1vw, 12px);
+  margin: 20px 0 24px;
+}
+
+.home-gifs img {
+  display: block;
+  min-width: 0;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: contain;
+  margin: 0;
+}
+
 @media (max-width: 600px) {
   .home-photo-controls {
     flex-wrap: wrap;
@@ -236,21 +256,4 @@ body:has(.ford-controls) .home-photo-controls .home-background-controls {
   .young-modi-photo-frame {
     flex-basis: 100%;
   }
-
-  /* GIF on its own row below the photos, capped like the young photo. */
-.homepage-gif-frame {
-  max-width: 400px;
-  margin: 0 0 24px;
-}
-
-.homepage-gif {
-  display: block;
-  width: 100%;
-  height: auto;
-  margin: 0;
-}
-
-
-
-
 }

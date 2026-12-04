@@ -11,7 +11,7 @@ project:
 website:
   title: "Modi Goldstein-Rosenfeld"
   site-url: https://modigr.com
-  favicon: media/favicon.png
+  favicon: media/pictures/favicon.png
   navbar:
     left:
       - href: index.qmd

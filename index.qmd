@@ -16,17 +16,11 @@ Feel free to email me at [mbg237@cornell.edu](mailto:mbg237@cornell.edu)!
 
 </div>
 
-
-
-
-
-
-
 ::: {.home-photo-controls}
 
 ```{=html}
 <div class="homepage-photo-frame">
-  <img src="media/modi.jpg" class="homepage-photo" alt="Photo of me looking up" width="4608" height="3456">
+  <img src="media/pictures/modi.jpg" class="homepage-photo" alt="Photo of me looking up" width="4608" height="3456">
 </div>
 ```
 
@@ -34,17 +28,24 @@ Feel free to email me at [mbg237@cornell.edu](mailto:mbg237@cornell.edu)!
 
 ```{=html}
 <figure class="young-modi-photo-frame">
-  <img src="media/young_modi.jpg" class="young-modi-photo" alt="Photo of me when I was younger" width="4032" height="3024">
+  <img src="media/pictures/young_modi.jpg" class="young-modi-photo" alt="Photo of me when I was younger" width="4032" height="3024">
   <figcaption>may 14th, 2010</figcaption>
 </figure>
 ```
 
-```{=html}
-<img src="https://64.media.tumblr.com/592d1c84f5ddedda482989fdd352a9c9/tumblr_ncx3k4PHUh1tk2r8jo1_500.gif"
-     alt="cool skateboard gif"
-     loading="lazy" referrerpolicy="no-referrer"
-     style="display: block; width: 200px; max-width: 100%; height: auto; margin: 0 0 24px;">
-```
+:::
 
+::: {.home-gifs role="region" aria-label="Animated GIF gallery"}
+
+```{=html}
+<img src="media/gifs/skateboard.gif" alt="Cool skateboard GIF" loading="lazy">
+<img src="media/gifs/pikachu.gif" alt="A Pokémon trainer walking with Pikachu" loading="lazy">
+<img src="media/gifs/rubiks-cube.gif" alt="An animated Rubik's cube" loading="lazy">
+<img src="media/gifs/r2d2-cat.gif" alt="R2-D2 dancing with a cat on his head" loading="lazy">
+<img src="media/gifs/fallout-agility.gif" alt="Vault Boy performing the Agility emote from Fallout" loading="lazy">
+<img src="media/gifs/pixel-walk.gif" alt="A walking pixel-art character" loading="lazy">
+<img src="media/gifs/tweek-run.gif" alt="Tweek from South Park running" loading="lazy">
+<img src="media/gifs/kirby.gif" alt="An animated smiling Kirby" loading="lazy">
+```
 
 :::

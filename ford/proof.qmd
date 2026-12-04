@@ -17,7 +17,7 @@ $$
 P=\left(\frac{nx_1+mx_2}{m+n},\;\frac{ny_1+my_2}{m+n}\right).
 $$
 
-![Internal division of a line segment. Diagram by [Huzaifa abedeen](https://commons.wikimedia.org/wiki/File:Internal_division.png), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).](../media/section-formula.png){#fig-section-formula width=560 fig-alt="A line segment divided at an interior point, with red and green similar right triangles illustrating the section formula." style="background: white; padding: 12px;"}
+![Internal division of a line segment. Diagram by [Huzaifa abedeen](https://commons.wikimedia.org/wiki/File:Internal_division.png), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).](../media/pictures/section-formula.png){#fig-section-formula width=560 fig-alt="A line segment divided at an interior point, with red and green similar right triangles illustrating the section formula." style="background: white; padding: 12px;"}
 
 The tangent point $T$ lies between the centers, at distances $R_1$ and $R_2$ from $C_1$ and $C_2$, respectively. So we can substitute $A=C_1$, $B=C_2$, $m=R_1$, and $n=R_2$:
 
