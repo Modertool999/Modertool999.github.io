@@ -6,6 +6,8 @@ Some ideas I've been thinking about recently:
 
 - Univalent foundations: the idea that HoTT can serve as a foundation for all of mathematics in place of [ZFC set theory](https://en.wikipedia.org/wiki/Zermelo%E2%80%93Fraenkel_set_theory).
 
+- Free models of any theory form a monad!!! That is super cool!!!!!
+
 - Verifying proof assistants: Rocq and Lean are built on type theories believed to be sound, but how do we know their kernels correctly implement those theories? Both have shipped kernel bugs that allowed proofs of `False`.
 
   - An example I find especially interesting is a [“disproof” of the Collatz conjecture](https://leodemoura.github.io/blog/2026-8-1-postmortem-for-kernel-soundness-bug-14576/) that Lean accepted because of a kernel bug.
