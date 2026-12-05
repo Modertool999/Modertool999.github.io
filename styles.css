@@ -19,6 +19,41 @@
   opacity: 0.8;
 }
 
+/* Keep the full name readable while secondary links live in the mobile menu. */
+@media (max-width: 991.98px) {
+  .navbar .navbar-brand-container {
+    flex: 1 1 0;
+    max-width: none;
+  }
+
+  .navbar .navbar-brand {
+    margin-right: 0;
+    font-size: 1rem;
+    line-height: 1.25;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .navbar #quarto-search {
+    flex: 0 0 40px;
+    margin-left: 0.25rem;
+  }
+
+  .navbar .navbar-collapse .quarto-navbar-tools {
+    display: flex;
+    gap: 0.5rem;
+    margin: 0.5rem 0 0;
+  }
+
+  .navbar .quarto-navigation-tool {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+  }
+}
+
 /* Ford background: behind homepage content, without blocking clicks. */
 body:has(.ford-controls) {
   isolation: isolate;

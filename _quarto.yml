@@ -13,6 +13,7 @@ website:
   site-url: https://modigr.com
   favicon: media/pictures/favicon.png
   navbar:
+    tools-collapse: true
     left:
       - href: index.qmd
         text: Home
