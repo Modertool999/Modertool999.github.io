@@ -4,6 +4,7 @@ project:
     - index.qmd
     - teaching.qmd
     - research.qmd
+    - misc.qmd
     - ford/*.qmd
   resources:
     - misc/ford-background.js
@@ -23,6 +24,8 @@ website:
         text: Research
       - href: ford/index.qmd
         text: Ford Circles
+      - href: misc.qmd
+        text: Misc.
     tools:
       - icon: github
         href: https://github.com/Modertool999
