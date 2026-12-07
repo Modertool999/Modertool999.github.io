@@ -1,6 +1,6 @@
 <div class="home-cover">
 
-I'm a senior at Cornell interested in programming language theory and formal verification, especially for {probabilistic, nondeterministic, concurrent} programs. I also enjoy category theory, [HoTT](https://en.wikipedia.org/wiki/Homotopy_type_theory), logic, {co, universal, $\varepsilon$} $\cdot$ algebra, and complexity theory.
+I'm a senior at Cornell interested in programming language theory and formal verification, especially for {probabilistic, nondeterministic, concurrent} programs. I also enjoy category theory, [HoTT](https://en.wikipedia.org/wiki/Homotopy_type_theory), logic, {co, universal, $\varepsilon$} $\cdot$ algebra, and computational complexity theory.
 
 Some ideas I've been thinking about recently:
 
