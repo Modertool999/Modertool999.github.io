@@ -39,5 +39,6 @@ website:
 
 format:
   html:
+    mainfont: "Helvetica, Arial, sans-serif"
     respect-user-color-scheme: true
     css: styles.css
